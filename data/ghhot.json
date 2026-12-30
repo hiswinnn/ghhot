@@ -1,5 +1,5 @@
 {
- "updated_at": 1798517384,
+ "updated_at": 1798597954,
  "ranges": {
   "day": {
    "label": "今日",
@@ -8,200 +8,200 @@
      "full_name": "0x0funky/agent-sprite-forge",
      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-     "stars": 11209,
-     "gained": 1492,
+     "stars": 13238,
+     "gained": 2086,
      "language": "Python",
      "rank": 1
-    },
-    {
-     "full_name": "Thysrael/Horizon",
-     "html_url": "https://github.com/Thysrael/Horizon",
-     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-     "stars": 22877,
-     "gained": 1853,
-     "language": "Python",
-     "rank": 2
-    },
-    {
-     "full_name": "thisnick/agent-wechat",
-     "html_url": "https://github.com/thisnick/agent-wechat",
-     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-     "stars": 3994,
-     "gained": 841,
-     "language": "Rust",
-     "rank": 3
     },
     {
      "full_name": "BitterSecurity/Decepticon",
      "html_url": "https://github.com/BitterSecurity/Decepticon",
      "description": "Autonomous Hacking Agent for Red Team",
-     "stars": 28558,
-     "gained": 1546,
+     "stars": 30534,
+     "gained": 2508,
      "language": "Python",
+     "rank": 2
+    },
+    {
+     "full_name": "Thysrael/Horizon",
+     "html_url": "https://github.com/Thysrael/Horizon",
+     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "stars": 23885,
+     "gained": 1197,
+     "language": "Python",
+     "rank": 3
+    },
+    {
+     "full_name": "thisnick/agent-wechat",
+     "html_url": "https://github.com/thisnick/agent-wechat",
+     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "stars": 5223,
+     "gained": 1877,
+     "language": "Rust",
      "rank": 4
     },
     {
-     "full_name": "NVIDIA/warp",
-     "html_url": "https://github.com/NVIDIA/warp",
-     "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-     "stars": 8775,
-     "gained": 680,
-     "language": "Python",
+     "full_name": "shinyobjectz/raea",
+     "html_url": "https://github.com/shinyobjectz/raea",
+     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+     "stars": 7943,
+     "gained": 295,
+     "language": "TypeScript",
      "rank": 5
     },
     {
-     "full_name": "lusor-ai/lusor",
-     "html_url": "https://github.com/lusor-ai/lusor",
-     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-     "stars": 2734,
-     "gained": 920,
-     "language": "TypeScript",
+     "full_name": "infiniflow/ragflow",
+     "html_url": "https://github.com/infiniflow/ragflow",
+     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+     "stars": 96730,
+     "gained": 280,
+     "language": "Go",
      "rank": 6
-    },
-    {
-     "full_name": "google/or-tools",
-     "html_url": "https://github.com/google/or-tools",
-     "description": "Google's Operations Research tools:",
-     "stars": 16630,
-     "gained": 605,
-     "language": "C++",
-     "rank": 7
-    },
-    {
-     "full_name": "yushui2022/Moltskin-Browser",
-     "html_url": "https://github.com/yushui2022/Moltskin-Browser",
-     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-     "stars": 1798,
-     "gained": 532,
-     "language": "Python",
-     "rank": 8
     },
     {
      "full_name": "Panniantong/Agent-Reach",
      "html_url": "https://github.com/Panniantong/Agent-Reach",
      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-     "stars": 128923,
-     "gained": 2232,
+     "stars": 130398,
+     "gained": 1676,
      "language": "Python",
+     "rank": 7
+    },
+    {
+     "full_name": "mattpocock/skills",
+     "html_url": "https://github.com/mattpocock/skills",
+     "description": "Skills for Real Engineers. Straight from my .agents directory.",
+     "stars": 360946,
+     "gained": 1134,
+     "language": "Shell",
+     "rank": 8
+    },
+    {
+     "full_name": "pbakaus/impeccable",
+     "html_url": "https://github.com/pbakaus/impeccable",
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+     "stars": 133099,
+     "gained": 561,
+     "language": "Rust",
      "rank": 9
     },
     {
-     "full_name": "opendatalab/MinerU",
-     "html_url": "https://github.com/opendatalab/MinerU",
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-     "stars": 88506,
-     "gained": 1071,
-     "language": "Python",
+     "full_name": "HeyPuter/everything",
+     "html_url": "https://github.com/HeyPuter/everything",
+     "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+     "stars": 17661,
+     "gained": 692,
+     "language": "JavaScript",
      "rank": 10
     },
     {
-     "full_name": "sergebulaev/linkedin-skills",
-     "html_url": "https://github.com/sergebulaev/linkedin-skills",
-     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad",
-     "stars": 9049,
-     "gained": 910,
+     "full_name": "NousResearch/hermes-agent",
+     "html_url": "https://github.com/NousResearch/hermes-agent",
+     "description": "The agent that grows with you",
+     "stars": 277573,
+     "gained": 390,
      "language": "Python",
      "rank": 11
     }
    ],
    "star_items": [
     {
-     "full_name": "Panniantong/Agent-Reach",
-     "html_url": "https://github.com/Panniantong/Agent-Reach",
-     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-     "stars": 128923,
-     "gained": 2232,
-     "language": "Python",
+     "full_name": "mattpocock/skills",
+     "html_url": "https://github.com/mattpocock/skills",
+     "description": "Skills for Real Engineers. Straight from my .agents directory.",
+     "stars": 360946,
+     "gained": 1134,
+     "language": "Shell",
      "rank": 1
     },
     {
-     "full_name": "opendatalab/MinerU",
-     "html_url": "https://github.com/opendatalab/MinerU",
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-     "stars": 88506,
-     "gained": 1071,
+     "full_name": "NousResearch/hermes-agent",
+     "html_url": "https://github.com/NousResearch/hermes-agent",
+     "description": "The agent that grows with you",
+     "stars": 277573,
+     "gained": 390,
      "language": "Python",
      "rank": 2
+    },
+    {
+     "full_name": "pbakaus/impeccable",
+     "html_url": "https://github.com/pbakaus/impeccable",
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+     "stars": 133099,
+     "gained": 561,
+     "language": "Rust",
+     "rank": 3
+    },
+    {
+     "full_name": "Panniantong/Agent-Reach",
+     "html_url": "https://github.com/Panniantong/Agent-Reach",
+     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+     "stars": 130398,
+     "gained": 1676,
+     "language": "Python",
+     "rank": 4
+    },
+    {
+     "full_name": "infiniflow/ragflow",
+     "html_url": "https://github.com/infiniflow/ragflow",
+     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+     "stars": 96730,
+     "gained": 280,
+     "language": "Go",
+     "rank": 5
     },
     {
      "full_name": "BitterSecurity/Decepticon",
      "html_url": "https://github.com/BitterSecurity/Decepticon",
      "description": "Autonomous Hacking Agent for Red Team",
-     "stars": 28558,
-     "gained": 1546,
+     "stars": 30534,
+     "gained": 2508,
      "language": "Python",
-     "rank": 3
+     "rank": 6
     },
     {
      "full_name": "Thysrael/Horizon",
      "html_url": "https://github.com/Thysrael/Horizon",
      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-     "stars": 22877,
-     "gained": 1853,
+     "stars": 23885,
+     "gained": 1197,
      "language": "Python",
-     "rank": 4
+     "rank": 7
     },
     {
-     "full_name": "google/or-tools",
-     "html_url": "https://github.com/google/or-tools",
-     "description": "Google's Operations Research tools:",
-     "stars": 16630,
-     "gained": 605,
-     "language": "C++",
-     "rank": 5
+     "full_name": "HeyPuter/everything",
+     "html_url": "https://github.com/HeyPuter/everything",
+     "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+     "stars": 17661,
+     "gained": 692,
+     "language": "JavaScript",
+     "rank": 8
     },
     {
      "full_name": "0x0funky/agent-sprite-forge",
      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-     "stars": 11209,
-     "gained": 1492,
+     "stars": 13238,
+     "gained": 2086,
      "language": "Python",
-     "rank": 6
+     "rank": 9
     },
     {
-     "full_name": "sergebulaev/linkedin-skills",
-     "html_url": "https://github.com/sergebulaev/linkedin-skills",
-     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad",
-     "stars": 9049,
-     "gained": 910,
-     "language": "Python",
-     "rank": 7
-    },
-    {
-     "full_name": "NVIDIA/warp",
-     "html_url": "https://github.com/NVIDIA/warp",
-     "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-     "stars": 8775,
-     "gained": 680,
-     "language": "Python",
-     "rank": 8
+     "full_name": "shinyobjectz/raea",
+     "html_url": "https://github.com/shinyobjectz/raea",
+     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+     "stars": 7943,
+     "gained": 295,
+     "language": "TypeScript",
+     "rank": 10
     },
     {
      "full_name": "thisnick/agent-wechat",
      "html_url": "https://github.com/thisnick/agent-wechat",
      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-     "stars": 3994,
-     "gained": 841,
+     "stars": 5223,
+     "gained": 1877,
      "language": "Rust",
-     "rank": 9
-    },
-    {
-     "full_name": "lusor-ai/lusor",
-     "html_url": "https://github.com/lusor-ai/lusor",
-     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-     "stars": 2734,
-     "gained": 920,
-     "language": "TypeScript",
-     "rank": 10
-    },
-    {
-     "full_name": "yushui2022/Moltskin-Browser",
-     "html_url": "https://github.com/yushui2022/Moltskin-Browser",
-     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-     "stars": 1798,
-     "gained": 532,
-     "language": "Python",
      "rank": 11
     }
    ]
@@ -213,17 +213,17 @@
      "full_name": "Thysrael/Horizon",
      "html_url": "https://github.com/Thysrael/Horizon",
      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-     "stars": 22877,
-     "gained": 6163,
+     "stars": 23885,
+     "gained": 7285,
      "language": "Python",
      "rank": 1
     },
     {
-     "full_name": "google/GNM",
-     "html_url": "https://github.com/google/GNM",
-     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-     "stars": 11123,
-     "gained": 5340,
+     "full_name": "NVIDIA/NOCA",
+     "html_url": "https://github.com/NVIDIA/NOCA",
+     "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+     "stars": 14544,
+     "gained": 7007,
      "language": "Python",
      "rank": 2
     },
@@ -231,90 +231,90 @@
      "full_name": "kalil0321/reverse-api-engineer",
      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-     "stars": 14809,
-     "gained": 7825,
+     "stars": 15448,
+     "gained": 8120,
      "language": "Python",
      "rank": 3
-    },
-    {
-     "full_name": "Leonxlnx/cinetic",
-     "html_url": "https://github.com/Leonxlnx/cinetic",
-     "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-     "stars": 15304,
-     "gained": 6968,
-     "language": "TypeScript",
-     "rank": 4
-    },
-    {
-     "full_name": "deepseek-ai/3FS",
-     "html_url": "https://github.com/deepseek-ai/3FS",
-     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-     "stars": 13059,
-     "gained": 1672,
-     "language": "C++",
-     "rank": 5
-    },
-    {
-     "full_name": "openhackai/OpenHack",
-     "html_url": "https://github.com/openhackai/OpenHack",
-     "description": "The #1 Open Source Pentest Harness",
-     "stars": 6507,
-     "gained": 2828,
-     "language": "TypeScript",
-     "rank": 6
-    },
-    {
-     "full_name": "fastrepl/anarlog",
-     "html_url": "https://github.com/fastrepl/anarlog",
-     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-     "stars": 15194,
-     "gained": 2923,
-     "language": "Rust",
-     "rank": 7
-    },
-    {
-     "full_name": "HKUDS/Vibe-Trading",
-     "html_url": "https://github.com/HKUDS/Vibe-Trading",
-     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-     "stars": 44653,
-     "gained": 3228,
-     "language": "Python",
-     "rank": 8
-    },
-    {
-     "full_name": "hacksider/Deep-Live-Cam",
-     "html_url": "https://github.com/hacksider/Deep-Live-Cam",
-     "description": "real time face swap and one-click video deepfake with only a single image",
-     "stars": 103011,
-     "gained": 2978,
-     "language": "Python",
-     "rank": 9
-    },
-    {
-     "full_name": "mlflow/mlflow",
-     "html_url": "https://github.com/mlflow/mlflow",
-     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applicati",
-     "stars": 30783,
-     "gained": 1426,
-     "language": "Python",
-     "rank": 10
     },
     {
      "full_name": "0x0funky/agent-sprite-forge",
      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-     "stars": 11209,
-     "gained": 3153,
+     "stars": 13238,
+     "gained": 5225,
+     "language": "Python",
+     "rank": 4
+    },
+    {
+     "full_name": "hacksider/Deep-Live-Cam",
+     "html_url": "https://github.com/hacksider/Deep-Live-Cam",
+     "description": "real time face swap and one-click video deepfake with only a single image",
+     "stars": 103263,
+     "gained": 2906,
+     "language": "Python",
+     "rank": 5
+    },
+    {
+     "full_name": "Leonxlnx/cinetic",
+     "html_url": "https://github.com/Leonxlnx/cinetic",
+     "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+     "stars": 15827,
+     "gained": 5743,
+     "language": "TypeScript",
+     "rank": 6
+    },
+    {
+     "full_name": "google/GNM",
+     "html_url": "https://github.com/google/GNM",
+     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+     "stars": 11410,
+     "gained": 3589,
+     "language": "Python",
+     "rank": 7
+    },
+    {
+     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+     "stars": 175864,
+     "gained": 8920,
+     "language": "Python",
+     "rank": 8
+    },
+    {
+     "full_name": "mlflow/mlflow",
+     "html_url": "https://github.com/mlflow/mlflow",
+     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applicati",
+     "stars": 30868,
+     "gained": 1505,
+     "language": "Python",
+     "rank": 9
+    },
+    {
+     "full_name": "fastrepl/anarlog",
+     "html_url": "https://github.com/fastrepl/anarlog",
+     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+     "stars": 15362,
+     "gained": 2379,
+     "language": "Rust",
+     "rank": 10
+    },
+    {
+     "full_name": "Panniantong/Agent-Reach",
+     "html_url": "https://github.com/Panniantong/Agent-Reach",
+     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+     "stars": 130398,
+     "gained": 6938,
      "language": "Python",
      "rank": 11
     },
     {
-     "full_name": "Jakubantalik/transitions.dev",
-     "html_url": "https://github.com/Jakubantalik/transitions.dev",
-     "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-     "stars": 8597,
-     "gained": 1405,
-     "language": "HTML",
+     "full_name": "Gamer92000/echo-dot-assist",
+     "html_url": "https://github.com/Gamer92000/echo-dot-assist",
+     "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C dae",
+     "stars": 4565,
+     "gained": 1641,
+     "language": "C",
      "rank": 12
     }
    ],
@@ -323,108 +323,108 @@
      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
      "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-     "stars": 174977,
-     "gained": 8272,
+     "stars": 175864,
+     "gained": 8920,
      "language": "Python",
      "rank": 1
+    },
+    {
+     "full_name": "Panniantong/Agent-Reach",
+     "html_url": "https://github.com/Panniantong/Agent-Reach",
+     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+     "stars": 130398,
+     "gained": 6938,
+     "language": "Python",
+     "rank": 2
     },
     {
      "full_name": "hacksider/Deep-Live-Cam",
      "html_url": "https://github.com/hacksider/Deep-Live-Cam",
      "description": "real time face swap and one-click video deepfake with only a single image",
-     "stars": 103011,
-     "gained": 2978,
-     "language": "Python",
-     "rank": 2
-    },
-    {
-     "full_name": "sickn33/agentic-awesome-skills",
-     "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-     "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-     "stars": 55794,
-     "gained": 2473,
+     "stars": 103263,
+     "gained": 2906,
      "language": "Python",
      "rank": 3
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "html_url": "https://github.com/opendatalab/MinerU",
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+     "stars": 89080,
+     "gained": 3455,
+     "language": "Python",
+     "rank": 4
     },
     {
      "full_name": "HKUDS/Vibe-Trading",
      "html_url": "https://github.com/HKUDS/Vibe-Trading",
      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-     "stars": 44653,
-     "gained": 3228,
+     "stars": 44874,
+     "gained": 2686,
      "language": "Python",
-     "rank": 4
-    },
-    {
-     "full_name": "Ray-lea/Argus",
-     "html_url": "https://github.com/Ray-lea/Argus",
-     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-     "stars": 42156,
-     "gained": 10904,
-     "language": "Rust",
      "rank": 5
     },
     {
      "full_name": "mlflow/mlflow",
      "html_url": "https://github.com/mlflow/mlflow",
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applicati",
-     "stars": 30783,
-     "gained": 1426,
+     "stars": 30868,
+     "gained": 1505,
      "language": "Python",
      "rank": 6
+    },
+    {
+     "full_name": "BitterSecurity/Decepticon",
+     "html_url": "https://github.com/BitterSecurity/Decepticon",
+     "description": "Autonomous Hacking Agent for Red Team",
+     "stars": 30534,
+     "gained": 7201,
+     "language": "Python",
+     "rank": 7
     },
     {
      "full_name": "Thysrael/Horizon",
      "html_url": "https://github.com/Thysrael/Horizon",
      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-     "stars": 22877,
-     "gained": 6163,
+     "stars": 23885,
+     "gained": 7285,
      "language": "Python",
-     "rank": 7
+     "rank": 8
+    },
+    {
+     "full_name": "google/or-tools",
+     "html_url": "https://github.com/google/or-tools",
+     "description": "Google's Operations Research tools:",
+     "stars": 16905,
+     "gained": 2132,
+     "language": "C++",
+     "rank": 9
     },
     {
      "full_name": "Leonxlnx/cinetic",
      "html_url": "https://github.com/Leonxlnx/cinetic",
      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-     "stars": 15304,
-     "gained": 6968,
+     "stars": 15827,
+     "gained": 5743,
      "language": "TypeScript",
-     "rank": 8
-    },
-    {
-     "full_name": "fastrepl/anarlog",
-     "html_url": "https://github.com/fastrepl/anarlog",
-     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-     "stars": 15194,
-     "gained": 2923,
-     "language": "Rust",
-     "rank": 9
+     "rank": 10
     },
     {
      "full_name": "kalil0321/reverse-api-engineer",
      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-     "stars": 14809,
-     "gained": 7825,
-     "language": "Python",
-     "rank": 10
-    },
-    {
-     "full_name": "NVIDIA/garak",
-     "html_url": "https://github.com/NVIDIA/garak",
-     "description": "the LLM vulnerability scanner",
-     "stars": 13662,
-     "gained": 2314,
+     "stars": 15448,
+     "gained": 8120,
      "language": "Python",
      "rank": 11
     },
     {
-     "full_name": "deepseek-ai/3FS",
-     "html_url": "https://github.com/deepseek-ai/3FS",
-     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-     "stars": 13059,
-     "gained": 1672,
-     "language": "C++",
+     "full_name": "fastrepl/anarlog",
+     "html_url": "https://github.com/fastrepl/anarlog",
+     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+     "stars": 15362,
+     "gained": 2379,
+     "language": "Rust",
      "rank": 12
     }
    ]
@@ -436,71 +436,71 @@
      "full_name": "BitterSecurity/Decepticon",
      "html_url": "https://github.com/BitterSecurity/Decepticon",
      "description": "Autonomous Hacking Agent for Red Team",
-     "stars": 28558,
-     "gained": 20027,
+     "stars": 30534,
+     "gained": 22629,
      "language": "Python",
      "rank": 1
+    },
+    {
+     "full_name": "google-gemini/demolab",
+     "html_url": "https://github.com/google-gemini/demolab",
+     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+     "stars": 11912,
+     "gained": 9343,
+     "language": "JavaScript",
+     "rank": 2
     },
     {
      "full_name": "jesdga95/basalt",
      "html_url": "https://github.com/jesdga95/basalt",
      "description": "Local inference engine optimized for NVIDIA Blackwell",
-     "stars": 10814,
-     "gained": 8430,
+     "stars": 11037,
+     "gained": 8607,
      "language": "C++",
-     "rank": 2
+     "rank": 3
     },
     {
      "full_name": "BaaRai/ARTEX",
      "html_url": "https://github.com/BaaRai/ARTEX",
      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-     "stars": 56654,
-     "gained": 32080,
+     "stars": 58362,
+     "gained": 32580,
      "language": "Go",
-     "rank": 3
-    },
-    {
-     "full_name": "langbot-app/LangBot",
-     "html_url": "https://github.com/langbot-app/LangBot",
-     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsA",
-     "stars": 27739,
-     "gained": 8515,
-     "language": "Python",
      "rank": 4
     },
     {
      "full_name": "stablyai/orca",
      "html_url": "https://github.com/stablyai/orca",
      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-     "stars": 220664,
-     "gained": 76969,
+     "stars": 223323,
+     "gained": 78849,
      "language": "TypeScript",
      "rank": 5
+    },
+    {
+     "full_name": "langbot-app/LangBot",
+     "html_url": "https://github.com/langbot-app/LangBot",
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsA",
+     "stars": 27920,
+     "gained": 8715,
+     "language": "Python",
+     "rank": 6
     },
     {
      "full_name": "openai/plugins",
      "html_url": "https://github.com/openai/plugins",
      "description": "OpenAI Plugins",
-     "stars": 13476,
-     "gained": 5116,
+     "stars": 13574,
+     "gained": 5229,
      "language": "JavaScript",
-     "rank": 6
-    },
-    {
-     "full_name": "p-e-w/heretic",
-     "html_url": "https://github.com/p-e-w/heretic",
-     "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-     "stars": 50239,
-     "gained": 6892,
-     "language": "Python",
      "rank": 7
     },
     {
      "full_name": "VoltAgent/awesome-design-md",
      "html_url": "https://github.com/VoltAgent/awesome-design-md",
      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-     "stars": 148065,
-     "gained": 18612,
+     "stars": 148839,
+     "gained": 19330,
      "language": "",
      "rank": 8
     },
@@ -508,8 +508,8 @@
      "full_name": "google-gemini/gemini-skills",
      "html_url": "https://github.com/google-gemini/gemini-skills",
      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-     "stars": 8578,
-     "gained": 3743,
+     "stars": 8677,
+     "gained": 3807,
      "language": "Python",
      "rank": 9
     },
@@ -517,27 +517,27 @@
      "full_name": "mksglu/context-mode",
      "html_url": "https://github.com/mksglu/context-mode",
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, ",
-     "stars": 45054,
-     "gained": 10685,
+     "stars": 45224,
+     "gained": 10840,
      "language": "JavaScript",
      "rank": 10
+    },
+    {
+     "full_name": "p-e-w/heretic",
+     "html_url": "https://github.com/p-e-w/heretic",
+     "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+     "stars": 50398,
+     "gained": 6697,
+     "language": "Python",
+     "rank": 11
     },
     {
      "full_name": "ccch1mneyyy/dsh-Go",
      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-     "stars": 83639,
-     "gained": 51425,
+     "stars": 84853,
+     "gained": 52290,
      "language": "Dart",
-     "rank": 11
-    },
-    {
-     "full_name": "MengTo/Skills",
-     "html_url": "https://github.com/MengTo/Skills",
-     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-     "stars": 14526,
-     "gained": 5983,
-     "language": "HTML",
      "rank": 12
     }
    ],
@@ -546,8 +546,8 @@
      "full_name": "stablyai/orca",
      "html_url": "https://github.com/stablyai/orca",
      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-     "stars": 220664,
-     "gained": 76969,
+     "stars": 223323,
+     "gained": 78849,
      "language": "TypeScript",
      "rank": 1
     },
@@ -555,8 +555,8 @@
      "full_name": "VoltAgent/awesome-design-md",
      "html_url": "https://github.com/VoltAgent/awesome-design-md",
      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-     "stars": 148065,
-     "gained": 18612,
+     "stars": 148839,
+     "gained": 19330,
      "language": "",
      "rank": 2
     },
@@ -564,8 +564,8 @@
      "full_name": "mvanhorn/last30days-skill",
      "html_url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 88517,
-     "gained": 12086,
+     "stars": 88777,
+     "gained": 11848,
      "language": "Python",
      "rank": 3
     },
@@ -573,8 +573,8 @@
      "full_name": "unslothai/unsloth",
      "html_url": "https://github.com/unslothai/unsloth",
      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-     "stars": 85636,
-     "gained": 5373,
+     "stars": 85770,
+     "gained": 5468,
      "language": "Python",
      "rank": 4
     },
@@ -582,8 +582,8 @@
      "full_name": "ccch1mneyyy/dsh-Go",
      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-     "stars": 83639,
-     "gained": 51425,
+     "stars": 84853,
+     "gained": 52290,
      "language": "Dart",
      "rank": 5
     },
@@ -591,8 +591,8 @@
      "full_name": "shanraisshan/claude-code-best-practice",
      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-     "stars": 76736,
-     "gained": 7323,
+     "stars": 76942,
+     "gained": 7580,
      "language": "HTML",
      "rank": 6
     },
@@ -600,53 +600,53 @@
      "full_name": "BaaRai/ARTEX",
      "html_url": "https://github.com/BaaRai/ARTEX",
      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-     "stars": 56654,
-     "gained": 32080,
+     "stars": 58362,
+     "gained": 32580,
      "language": "Go",
      "rank": 7
-    },
-    {
-     "full_name": "sickn33/agentic-awesome-skills",
-     "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-     "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-     "stars": 55794,
-     "gained": 5319,
-     "language": "Python",
-     "rank": 8
     },
     {
      "full_name": "p-e-w/heretic",
      "html_url": "https://github.com/p-e-w/heretic",
      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-     "stars": 50239,
-     "gained": 6892,
+     "stars": 50398,
+     "gained": 6697,
      "language": "Python",
-     "rank": 9
+     "rank": 8
     },
     {
      "full_name": "mksglu/context-mode",
      "html_url": "https://github.com/mksglu/context-mode",
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, ",
-     "stars": 45054,
-     "gained": 10685,
+     "stars": 45224,
+     "gained": 10840,
      "language": "JavaScript",
+     "rank": 9
+    },
+    {
+     "full_name": "cursor/plugins",
+     "html_url": "https://github.com/cursor/plugins",
+     "description": "Cursor plugin specification and official plugins",
+     "stars": 30625,
+     "gained": 9082,
+     "language": "TypeScript",
      "rank": 10
     },
     {
      "full_name": "BitterSecurity/Decepticon",
      "html_url": "https://github.com/BitterSecurity/Decepticon",
      "description": "Autonomous Hacking Agent for Red Team",
-     "stars": 28558,
-     "gained": 20027,
+     "stars": 30534,
+     "gained": 22629,
      "language": "Python",
      "rank": 11
     },
     {
-     "full_name": "cursor/plugins",
-     "html_url": "https://github.com/cursor/plugins",
-     "description": "Cursor plugin specification and official plugins",
-     "stars": 28476,
-     "gained": 8325,
+     "full_name": "thesysdev/openui",
+     "html_url": "https://github.com/thesysdev/openui",
+     "description": "The Open Standard for Generative UI",
+     "stars": 28482,
+     "gained": 12884,
      "language": "TypeScript",
      "rank": 12
     }
@@ -659,7 +659,7 @@
      "full_name": "codecrafters-io/build-your-own-x",
      "html_url": "https://github.com/codecrafters-io/build-your-own-x",
      "description": "Master programming by recreating your favorite technologies from scratch.",
-     "stars": 571854,
+     "stars": 572103,
      "gained": null,
      "language": "Markdown",
      "rank": 1
@@ -668,7 +668,7 @@
      "full_name": "sindresorhus/awesome",
      "html_url": "https://github.com/sindresorhus/awesome",
      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-     "stars": 560275,
+     "stars": 560878,
      "gained": null,
      "language": "",
      "rank": 2
@@ -677,7 +677,7 @@
      "full_name": "morluto/rea",
      "html_url": "https://github.com/morluto/rea",
      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-     "stars": 514317,
+     "stars": 515765,
      "gained": null,
      "language": "TypeScript",
      "rank": 3
@@ -686,7 +686,7 @@
      "full_name": "public-apis/public-apis",
      "html_url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 506918,
+     "stars": 507168,
      "gained": null,
      "language": "Python",
      "rank": 4
@@ -695,7 +695,7 @@
      "full_name": "freeCodeCamp/freeCodeCamp",
      "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-     "stars": 460684,
+     "stars": 460712,
      "gained": null,
      "language": "TypeScript",
      "rank": 5
@@ -704,7 +704,7 @@
      "full_name": "EbookFoundation/free-programming-books",
      "html_url": "https://github.com/EbookFoundation/free-programming-books",
      "description": ":books: Freely available programming books",
-     "stars": 404540,
+     "stars": 404576,
      "gained": null,
      "language": "Python",
      "rank": 6
@@ -713,7 +713,7 @@
      "full_name": "openclaw/openclaw",
      "html_url": "https://github.com/openclaw/openclaw",
      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-     "stars": 397003,
+     "stars": 397060,
      "gained": null,
      "language": "TypeScript",
      "rank": 7
@@ -722,7 +722,7 @@
      "full_name": "donnemartin/system-design-primer",
      "html_url": "https://github.com/donnemartin/system-design-primer",
      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-     "stars": 381959,
+     "stars": 382107,
      "gained": null,
      "language": "Python",
      "rank": 8
@@ -731,7 +731,7 @@
      "full_name": "nilbuild/developer-roadmap",
      "html_url": "https://github.com/nilbuild/developer-roadmap",
      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-     "stars": 374738,
+     "stars": 374787,
      "gained": null,
      "language": "TypeScript",
      "rank": 9
@@ -740,7 +740,7 @@
      "full_name": "jwasham/coding-interview-university",
      "html_url": "https://github.com/jwasham/coding-interview-university",
      "description": "A complete computer science study plan to become a software engineer.",
-     "stars": 366235,
+     "stars": 366284,
      "gained": null,
      "language": "",
      "rank": 10
@@ -749,7 +749,7 @@
      "full_name": "mattpocock/skills",
      "html_url": "https://github.com/mattpocock/skills",
      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-     "stars": 359610,
+     "stars": 360946,
      "gained": null,
      "language": "Shell",
      "rank": 11
@@ -758,7 +758,7 @@
      "full_name": "awesome-selfhosted/awesome-selfhosted",
      "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-     "stars": 350995,
+     "stars": 351321,
      "gained": null,
      "language": "",
      "rank": 12
